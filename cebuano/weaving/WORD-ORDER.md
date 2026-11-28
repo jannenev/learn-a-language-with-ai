@@ -2,7 +2,7 @@
 
 The commonest English words matched to the Cebuano core words, and from that an order in which to weave them. *Little Redcap* was woven by this order; *The Wolf and the Seven Little Kids* was woven before it and follows it only in part.
 
-The frequencies are from the New General Service List 1.2 (Browne, Culligan and Phillips, CC BY-SA 4.0); see [`weaving/WORD-LISTS.md`](../../weaving/WORD-LISTS.md). The Cebuano words and their tiers are from [`../vocabulary.md`](../vocabulary.md). The decisions already taken for single words are in [`SWAPS.md`](SWAPS.md).
+The frequencies are from the New General Service List 1.2 (Browne, Culligan and Phillips, CC BY-SA 4.0); see [`weaving/WORD-LISTS.md`](../../weaving/WORD-LISTS.md). The Cebuano words and their tiers are from [`../vocabulary.md`](../vocabulary.md), version 2 of 2026-11-28. The decisions already taken for single words are in [`SWAPS.md`](SWAPS.md).
 
 ## What the match shows
 
@@ -10,13 +10,13 @@ The 105 commonest English headwords are 56 percent of all the words in ordinary 
 
 | Kind of swap        | What it means                                                                 | Headwords | Share of all text |
 | ------------------- | ----------------------------------------------------------------------------- | --------- | ----------------- |
-| plain               | one Cebuano word, same place in the sentence                                  | 16        | 8.5 %             |
-| judgment            | a Cebuano word, but each occurrence has to be looked at                       | 38        | 12.4 %            |
+| plain               | one Cebuano word, same place in the sentence                                  | 20        | 9.4 %             |
+| judgment            | a Cebuano word, but each occurrence has to be looked at                       | 45        | 14.2 %            |
 | hides a distinction | *sa*: one word where English chooses between in, at, to                       | 5         | 6.5 %             |
 | has to move         | the Cebuano word stands elsewhere in the sentence                             | 7         | 2.3 %             |
-| none                | no Cebuano word to put in (the, a, is and was, it, of, will, would ...)       | 39        | 26.1 %            |
+| none                | no Cebuano word to put in (the, a, is and was, it, of, will, would ...)       | 28        | 23.4 %            |
 
-So about a fifth of an English text can be woven without touching the sentence, a little over a quarter if *sa* is used, and a quarter of it never can. The shares are upper limits: a "judgment" word is swapped only where it fits, often in fewer than half of its places.
+So a little under a quarter of an English text can be woven without touching the sentence, about three tenths if *sa* is used, and a little under a quarter never can. Version 2 of the word list gave eleven of these headwords a Cebuano word (with, or, about, more, other, year, new, any, after, thing, need); with version 1 the shares were a fifth, a little over a quarter and a quarter. The shares are upper limits: a "judgment" word is swapped only where it fits, often in fewer than half of its places.
 
 ## The 105 commonest English words
 
@@ -41,7 +41,7 @@ Tier 1 and 2 are the tiers of the course's word list; "—" means the Cebuano wo
 | 15   | that    | nga; kana    | 1    | judgment            | *nga* joining; *kana* pointing |
 | 16   | we      | kami, kita   | 1    | judgment            | without or with the listener |
 | 17   | on      | sa           | 1    | hides a distinction |  |
-| 18   | with    | —            | —    | none                |  |
+| 18   | with    | uban         | 2    | judgment            | *uban sa*, with a person; not "with" a tool or a thing held |
 | 19   | this    | kini         | 1    | judgment            |  |
 | 20   | I       | ako          | 1    | plain               |  |
 | 21   | do      | —            | —    | none                | as a helper no word; as "make", *buhat* |
@@ -52,20 +52,20 @@ Tier 1 and 2 are the tiers of the course's word list; "—" means the Cebuano wo
 | 26   | from    | gikan        | 2    | judgment            |  |
 | 27   | by      | —            | —    | none                |  |
 | 28   | will    | —            | —    | none                | shown on the verb |
-| 29   | or      | —            | —    | none                | the word is not in the lists |
+| 29   | or      | o            | 2    | plain               | not *oo*, yes, which is also said *o* |
 | 30   | say     | ingon        | 2    | judgment            | *niingon* for said |
 | 31   | go      | adto         | 1    | judgment            | to a place; with its forms |
-| 32   | so      | —            | —    | none                |  |
+| 32   | so      | —            | —    | none                | *aron* for "so that", of purpose |
 | 33   | all     | tanan        | 2    | plain               |  |
 | 34   | if      | kung         | 2    | plain               |  |
 | 35   | one     | usa          | 2    | judgment            | in counting only |
 | 36   | would   | —            | —    | none                |  |
-| 37   | about   | —            | —    | none                |  |
+| 37   | about   | bahin        | 2    | judgment            | *bahin sa*, about a subject; not "about" meaning around or nearly |
 | 38   | can     | pwede        | 2    | judgment            |  |
 | 39   | which   | nga          | 1    | judgment            |  |
 | 40   | there   | didto        | 1    | judgment            | a place; not "there is" |
 | 41   | know    | kabalo       | 1    | judgment            | a fact, not a person |
-| 42   | more    | —            | —    | none                |  |
+| 42   | more    | mas          | 2    | judgment            | before a describing word (*mas dako*); not more of a thing |
 | 43   | get     | kuha         | 2    | judgment            | only "fetch, take" |
 | 44   | who     | kinsa        | 1    | judgment            | in questions only |
 | 45   | like    | gusto        | 1    | judgment            | "like" as want; "like" as similar is another word |
@@ -77,11 +77,11 @@ Tier 1 and 2 are the tiers of the course's word list; "—" means the Cebuano wo
 | 51   | what    | unsa         | 1    | judgment            | in questions only, not in exclamations |
 | 52   | up      | —            | —    | none                |  |
 | 53   | some    | —            | —    | none                |  |
-| 54   | other   | —            | —    | none                |  |
+| 54   | other   | lain         | 2    | judgment            | different, another; "the others" is *ang uban* |
 | 55   | out     | —            | —    | none                |  |
 | 56   | good    | maayo        | 1    | plain               |  |
 | 57   | people  | tawo         | 1    | judgment            | *mga tawo* |
-| 58   | year    | —            | —    | none                | the word is not in the lists |
+| 58   | year    | tuig         | 2    | plain               |  |
 | 59   | take    | kuha         | 2    | judgment            |  |
 | 60   | no      | dili, wala   | 1    | judgment            |  |
 | 61   | well    | maayo        | 1    | judgment            |  |
@@ -102,24 +102,24 @@ Tier 1 and 2 are the tiers of the course's word list; "—" means the Cebuano wo
 | 76   | want    | gusto        | 1    | plain               |  |
 | 77   | give    | hatag        | 2    | judgment            |  |
 | 78   | first   | una          | 2    | judgment            |  |
-| 79   | new     | —            | —    | none                |  |
+| 79   | new     | bag-o        | 2    | plain               |  |
 | 80   | way     | —            | —    | none                |  |
 | 81   | find    | —            | —    | none                |  |
 | 82   | over    | —            | —    | none                |  |
-| 83   | any     | —            | —    | none                |  |
-| 84   | after   | —            | —    | none                |  |
+| 83   | any     | bisan        | 2    | judgment            | before a question word: *bisan unsa*, anything |
+| 84   | after   | human        | 2    | judgment            | *human sa*, after a time or an event |
 | 85   | day     | adlaw        | 2    | plain               |  |
 | 86   | where   | asa          | 1    | judgment            | in questions only |
-| 87   | thing   | —            | —    | none                |  |
+| 87   | thing   | butang       | 2    | plain               |  |
 | 88   | most    | —            | —    | none                |  |
 | 89   | should  | —            | —    | none                |  |
-| 90   | need    | —            | —    | none                |  |
+| 90   | need    | kinahanglan  | 2    | judgment            | need and must; stands before the verb, as *gusto* does |
 | 91   | much    | daghan       | 1    | judgment            |  |
 | 92   | right   | —            | —    | none                |  |
 | 93   | how     | unsaon       | 2    | judgment            |  |
 | 94   | back    | balik        | 2    | judgment            |  |
 | 95   | mean    | —            | —    | none                |  |
-| 96   | even    | gani         | 2    | has to move         |  |
+| 96   | even    | gani         | 2    | has to move         | *bisan* for "even if" |
 | 97   | may     | pwede        | 2    | judgment            |  |
 | 98   | here    | diri         | 1    | plain               |  |
 | 99   | many    | daghan       | 1    | plain               |  |
@@ -167,6 +167,8 @@ English counterparts of other core words, with their rank.
 | 827  | sleep      | tulog        | 1    | judgment |
 
 Not in the list's first 2,800 at all, or very low: tired, hungry, mom, quick, sick.
+
+The numbers two to ten (*duha* to *napulo*, Tier 2) are not in the frequency list. Before a noun a number takes *ka*, in Tier 2 since version 2: *pito ka* dwarfs, *tulo ka bata*. *Usa* has so far been woven without it.
 
 ## The order
 
