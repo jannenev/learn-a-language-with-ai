@@ -2,7 +2,7 @@
 
 A woven story: the English tale with twelve Cebuano words put in place of their English ones. The first reading of this story; the second is [the 21-word version](little-redcap.21-words.md). The words are chosen by how common they are in English text generally, not taken over from the first story. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
-**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, out of copyright; the original is [`weaving/originals/grimm-little-redcap.txt`](../../weaving/originals/grimm-little-redcap.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
+**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-little-redcap.txt`](../../weaving/originals/grimm-little-redcap.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 
 **How to read it.** Read the story as you would in English. Look through the words once before starting; do not memorise them. When one comes up and you have forgotten it, the sentence usually tells you; if not, look back here.
 

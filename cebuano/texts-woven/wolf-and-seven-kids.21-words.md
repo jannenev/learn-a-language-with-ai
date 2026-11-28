@@ -2,7 +2,7 @@
 
 A woven story: the English tale with twenty-one Cebuano words put in place of their English ones. The second reading of this story: it keeps the twelve words of [the 12-word version](wolf-and-seven-kids.12-words.md) and adds nine; the third is [the 31-word version](wolf-and-seven-kids.31-words.md). How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
-**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, out of copyright; the original is [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
+**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 
 **How to read it.** Read the story as you would in English. Look through the words once before starting; do not memorise them. When one comes up and you have forgotten it, the sentence usually tells you; if not, look back here.
 
@@ -10,12 +10,12 @@ The twelve from before:
 
 | Cebuano | English         | Times in the story |
 | ------- | --------------- | ------------------ |
-| ug      | and             | 61                 |
+| ug      | and             | 60                 |
 | siya    | he, she         | 32                 |
 | mama    | mother          | 13                 |
 | unya    | then            | 9                  |
 | sila    | they            | 8                  |
-| gamay   | little          | 5                  |
+| gamay   | little          | 4                  |
 | dili    | not             | 5                  |
 | balay   | house           | 4                  |
 | gusto   | want            | 4                  |
@@ -37,7 +37,7 @@ The nine new ones:
 | naa     | is (present, in a place)  | 2                  |
 | diri    | here                      | 2                  |
 
-197 of the story's 1,111 words are Cebuano, a little under one in five.
+195 of the story's 1,111 words are Cebuano, a little under one in five.
 
 ---
 

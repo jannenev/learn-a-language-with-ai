@@ -2,7 +2,7 @@
 
 A woven story: the English tale with thirty-one Cebuano words put in place of their English ones. The third reading of this story: it keeps the twenty-one words of [the 21-word version](wolf-and-seven-kids.21-words.md) and adds ten. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
-**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, out of copyright; the original is [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
+**Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 
 **How to read it.** Read the story as you would in English. Look through the new words once before starting; do not memorise them. When one comes up and you have forgotten it, the sentence usually tells you; if not, look back here.
 
@@ -10,7 +10,7 @@ The twenty-one from before:
 
 | Cebuano | English                   | Times in the story |
 | ------- | ------------------------- | ------------------ |
-| ug      | and                       | 61                 |
+| ug      | and                       | 60                 |
 | siya    | he, she                   | 32                 |
 | mama    | mother                    | 13                 |
 | pero    | but                       | 12                 |
@@ -19,7 +19,7 @@ The twenty-one from before:
 | tanan   | all                       | 8                  |
 | nga     | that (joining two parts)  | 7                  |
 | ikaw    | you (one person), thou    | 6                  |
-| gamay   | little                    | 5                  |
+| gamay   | little                    | 4                  |
 | dili    | not                       | 5                  |
 | ako     | I                         | 5                  |
 | balay   | house                     | 4                  |
@@ -47,7 +47,7 @@ The ten new ones:
 | pagkaon         | food                         | 1                  |
 | tubig           | water                        | 1                  |
 
-245 of the story's 1,109 words are Cebuano, between one in five and one in four.
+243 of the story's 1,109 words are Cebuano, between one in five and one in four.
 
 ---
 
