@@ -8,7 +8,7 @@ What weaving is and why it is done this way: [`WHAT-IS-WEAVING.md`](WHAT-IS-WEAV
 
 Any English text can be woven. Prefer a story with dialogue and everyday content: the common words of a language come up most there.
 
-- **For publishing,** in this repository or anywhere else, the text must be free to use: out of copyright (the author and, for a translation, the translator dead for more than seventy years) or under a free licence.
+- **For publishing,** in this repository or anywhere else, the text must be free to use: out of copyright (the author and, for a translation, the translator dead for more than seventy years) or under a free licence. Some countries protect longer, up to a hundred years after death (Mexico). For a text under a hundred years, say where it is out of copyright ("in the EU and the US"), not simply that it is.
 - **For one's own reading,** in many countries, most of the EU among them, a book one has lawfully obtained may be edited for one's own use, and weaving is such an edit. The law differs by country, so check your own. The steps are the same; the result stays with the reader. More in "Weaving one's own book" in [`WHAT-IS-WEAVING.md`](WHAT-IS-WEAVING.md).
 
 ## Steps

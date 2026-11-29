@@ -4,6 +4,8 @@ English stories with Cebuano core words woven in: a second way of reading, besid
 
 The weaving was done with AI assistance and has not been checked by a native speaker.
 
+The licence of this repository covers what the weaving added: the Cebuano words and where they stand, the word tables and the notes. The English text of each story has its own copyright status, given in the story's status line.
+
 ## The stories
 
 Read the versions of a story in order, some days apart.
