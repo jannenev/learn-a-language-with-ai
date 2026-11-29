@@ -40,6 +40,6 @@ Early, and not yet verified. The Cebuano texts, word lists, grammar notes and pr
 
 ## Licence
 
-The texts and documents in this repository (the method, the Cebuano material and the PDFs made from it) are under the [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE) licence (CC BY-SA 4.0). You may use, change and share them, also commercially, as long as you credit the source and release what you make from them under the same licence. The scripts in [`tools/`](tools/) are under the [MIT licence](tools/LICENSE).
+The texts and documents in this repository (the method, the Cebuano material and the PDFs made from it) are under the [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE) licence (CC BY-SA 4.0). You may use, change and share them, also commercially, as long as you credit the source and release what you make from them under the same licence. The scripts in [`tools/`](tools/) are under the [MIT licence](tools/LICENSE). The English originals in [`weaving/originals/`](weaving/originals/) are out of copyright, so this licence does not apply to them (the dates are given there); in the woven stories it covers only what was added.
 
 To credit: "Learn a language with AI" by Janne Nevalainen, github.com/jannenev/learn-a-language-with-ai, CC BY-SA 4.0.
