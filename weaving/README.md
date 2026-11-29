@@ -32,7 +32,7 @@ A woven story teaches words, the common ones that return in every text. It does 
 How the weaving itself is done is in [`HOW-TO-WEAVE.md`](HOW-TO-WEAVE.md). This is where the files go.
 
 1. **The original.** Only a text that is free to use. Save it untouched in [`originals/`](originals/) as plain text, and add its entry to [`originals/README.md`](originals/README.md): source, date fetched, copyright status.
-2. **The woven versions.** One file per version, named `<story>.<N>-words.md`, N being the number of words woven in. A new version goes in `<language>/texts-woven/draft/` and moves up to `<language>/texts-woven/` when the learner has read and accepted it. Add it to the list in that folder's `README.md`.
+2. **The woven versions.** One file per version, named `<story>.level-<L>.words-<N>.md`: L is the level, the version's place in the order of reading, and N the number of words woven in, which differs from story to story at the same level. A new version goes in `<language>/texts-woven/draft/` and moves up to `<language>/texts-woven/` when the learner has read and accepted it. Add it to the list in that folder's `README.md`.
 3. **The swaps.** What was decided for each word goes into `<language>/weaving/SWAPS.md`, so that the next story starts from it.
 
 A woven story file has, in this order:

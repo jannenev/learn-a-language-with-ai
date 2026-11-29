@@ -1,6 +1,6 @@
 # The Wolf ug the Seven Gamay Kids
 
-A woven story: the English tale with twelve Cebuano words put in place of their English ones. The first reading of this story; the second is [the 21-word version](wolf-and-seven-kids.21-words.md). How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
+A woven story: the English tale with twelve Cebuano words put in place of their English ones. The first reading of this story; the second is [the 21-word version](wolf-and-seven-kids.level-2.words-21.md). How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
 **Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 

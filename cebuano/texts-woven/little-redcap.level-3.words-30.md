@@ -1,6 +1,6 @@
 # Little Redcap
 
-A woven story: the English tale with thirty Cebuano words and phrases put in place of their English ones. The third reading of this story: it keeps the twenty-one words of [the second reading](little-redcap.21-words.md) and adds nine. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
+A woven story: the English tale with thirty Cebuano words and phrases put in place of their English ones. The third reading of this story: it keeps the twenty-one words of [the second reading](little-redcap.level-2.words-21.md) and adds nine. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
 **Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-little-redcap.txt`](../../weaving/originals/grimm-little-redcap.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 
@@ -138,4 +138,4 @@ In front sa balay was a great stone trough, so siya niingon sa bata, “Take the
 - **Mama** is mother.
 - **Four more English helper words are gone:** "did" three times before *wala*, and "do" before *ayaw*.
 
-The notes on the earlier words are in [the first](little-redcap.12-words.md) and [the second reading](little-redcap.21-words.md).
+The notes on the earlier words are in [the first](little-redcap.level-1.words-12.md) and [the second reading](little-redcap.level-2.words-21.md).

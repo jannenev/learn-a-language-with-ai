@@ -1,6 +1,6 @@
 # The Wolf ug the Seven Gamay Kids
 
-A woven story: the English tale with thirty-one Cebuano words put in place of their English ones. The third reading of this story: it keeps the twenty-one words of [the 21-word version](wolf-and-seven-kids.21-words.md) and adds ten. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
+A woven story: the English tale with thirty-one Cebuano words put in place of their English ones. The third reading of this story: it keeps the twenty-one words of [the 21-word version](wolf-and-seven-kids.level-2.words-21.md) and adds ten. How to read a woven story: [`weaving/README.md`](../../weaving/README.md).
 
 **Status.** The story is the Grimm tale in Margaret Hunt's translation of 1884, which is out of copyright. The same story in English only, without Cebuano words: [`weaving/originals/grimm-wolf-and-seven-kids.txt`](../../weaving/originals/grimm-wolf-and-seven-kids.txt). The weaving was done with AI assistance and has not been checked by a native speaker. It is a reading device, not a sample of how anyone speaks.
 
@@ -97,6 +97,6 @@ The new words:
 - **Inom, tulog** are bare roots here, after "to" and "still"; in a Cebuano sentence they would carry a beginning like *adto* does. "Had had iyang sleep out" keeps *sleep*.
 - **Kamo** is you to several persons (the mother to her kids), beside *ikaw* to one. **Kita** is we with the listener counted in (the mother to her kids: "kita will fill"), beside *kami* without. "Devour you tanan" and "each of you" keep *you*; after a verb or a small word the form is another one.
 
-The notes on the earlier words are in [the 21-word version](wolf-and-seven-kids.21-words.md).
+The notes on the earlier words are in [the 21-word version](wolf-and-seven-kids.level-2.words-21.md).
 
 **Where the words come from.** *Niingon* and *usa* are Tier 2, like *pero* and *tanan*; the other twenty-seven are Tier 1 (*iyang* as a form of *siya*; it has not appeared in the numbered texts yet).
