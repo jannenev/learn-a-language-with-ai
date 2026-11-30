@@ -17,3 +17,8 @@ This repository holds a method for learning the core of a language from short te
 
 - Follow `METHOD.md` and produce the same kinds of files as in `cebuano/`, in a folder named after the language. The scripts in `tools/` document their own formats; `wordcheck.py` and `pron.py` contain Cebuano specifics to replace.
 - For the core words, follow `docs/vocabulary/`: how to choose them, and how to check the list before texts are built on it.
+
+## Branches and worktrees
+
+- When starting work on a new feature, do the work apart from `main`: in a new git worktree with a branch of its own, or on a new branch.
+- Prefer a worktree while other sessions are working in this folder: switching the branch here would switch it for all of them.
