@@ -25,3 +25,7 @@ This repository holds a method for learning the core of a language from short te
 
 - When starting work on a new feature, do the work apart from `main`: in a new git worktree with a branch of its own, or on a new branch.
 - Prefer a worktree while other sessions are working in this folder: switching the branch here would switch it for all of them.
+
+## Keep what may be needed later
+
+- A script written for one task, and what it produced (counts, lists, intermediate files, the steps taken), goes into `local-tools/` when a kept file was made with it or a later session may need it, not into a scratch or temporary folder, which gets emptied. `local-tools/` is local and not committed; its `README.md` says what each thing is and how it was run.
